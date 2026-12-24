@@ -1,0 +1,11 @@
+{
+  "appId": "com.emberoath.arena",
+  "appName": "Ember Oath",
+  "webDir": "www",
+  "backgroundColor": "#0d0a14",
+  "plugins": {
+    "SystemBars": {
+      "hidden": true
+    }
+  }
+}
